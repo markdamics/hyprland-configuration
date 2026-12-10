@@ -1,0 +1,30 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "audioFx": {
+      "repo": "https://github.com/satoshoe-dev/dms-audiofx",
+      "commit": "34ec81b3551d2542eb631d496c8d19da6122a030"
+    },
+    "cavaVisualizer": {
+      "repo": "https://github.com/ernestowgg/cava-visualizer",
+      "commit": "2d08bef95bc7cd170ad5730a27791c9af6d80a52"
+    },
+    "dankKDEConnect": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankKDEConnect",
+      "commit": "a486ffcf15f81d578710fae31d6129b3a210d3f5"
+    },
+    "orbitBluetooth": {
+      "repo": "https://github.com/lung595/orbitBluetooth",
+      "commit": "b915d6735caa9bb843842b4b5a2aeb8f4ef62eb1"
+    },
+    "screenCaptureToolbar": {
+      "repo": "https://github.com/JDKamalakar/DMS-ScreenCapture_Toolbar",
+      "commit": "7b995fda27d87696816bc30e455b6f1a36086ab9"
+    },
+    "wallpaperCarousel": {
+      "repo": "https://github.com/motor-dev/wallpaperCarousel",
+      "commit": "0ed803b40736359d3b32aa9cd3aaf342b3695759"
+    }
+  }
+}

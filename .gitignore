@@ -1,0 +1,13 @@
+# Backups made by install.sh / editors
+*.bak-*
+*.backup-*
+
+# DMS runtime state and third-party plugins (pinned in config/dms/plugins.lock.json)
+config/dms/.changelog-*
+config/dms/.firstlaunch
+config/dms/plugins/*
+!config/dms/plugins/typedFocusedWindow/
+config/dms/plugins/*.meta
+
+# Neovim plugin manager state
+config/nvim/.git/

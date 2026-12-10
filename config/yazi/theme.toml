@@ -1,0 +1,107 @@
+# 静 yazi — Nord Zen (matches ~/.config/hypr). Only colours are overridden;
+# everything else (icons, separators, layout) stays at yazi's defaults.
+#
+#   night  #2e3440 #3b4252 #434c5e #4c566a   snow  #d8dee9 #e5e9f0 #eceff4
+#   frost  #8fbcbb #88c0d0 #81a1c1 #5e81ac   aurora #bf616a #d08770 #ebcb8b #a3be8c #b48ead
+
+[mgr]
+cwd = { fg = "#88c0d0", bold = true }
+
+find_keyword  = { fg = "#ebcb8b", bold = true, italic = true, underline = true }
+find_position = { fg = "#b48ead", bg = "reset", bold = true, italic = true }
+
+marker_copied   = { fg = "#a3be8c", bg = "#a3be8c" }
+marker_cut      = { fg = "#bf616a", bg = "#bf616a" }
+marker_marked   = { fg = "#88c0d0", bg = "#88c0d0" }
+marker_selected = { fg = "#ebcb8b", bg = "#ebcb8b" }
+
+count_copied   = { fg = "#2e3440", bg = "#a3be8c" }
+count_cut      = { fg = "#2e3440", bg = "#bf616a" }
+count_selected = { fg = "#2e3440", bg = "#ebcb8b" }
+
+border_style = { fg = "#4c566a" }
+
+[indicator]
+parent  = { fg = "#2e3440", bg = "#81a1c1" }
+current = { fg = "#2e3440", bg = "#88c0d0", bold = true }
+preview = { underline = true }
+
+[tabs]
+active   = { fg = "#2e3440", bg = "#88c0d0", bold = true }
+inactive = { fg = "#88c0d0", bg = "#3b4252" }
+
+[mode]
+normal_main = { fg = "#2e3440", bg = "#88c0d0", bold = true }
+normal_alt  = { fg = "#88c0d0", bg = "#3b4252" }
+select_main = { fg = "#2e3440", bg = "#b48ead", bold = true }
+select_alt  = { fg = "#b48ead", bg = "#3b4252" }
+unset_main  = { fg = "#2e3440", bg = "#d08770", bold = true }
+unset_alt   = { fg = "#d08770", bg = "#3b4252" }
+
+[status]
+perm_sep   = { fg = "#4c566a" }
+perm_type  = { fg = "#81a1c1" }
+perm_read  = { fg = "#ebcb8b" }
+perm_write = { fg = "#bf616a" }
+perm_exec  = { fg = "#a3be8c" }
+
+progress_label  = { fg = "#eceff4", bold = true }
+progress_normal = { fg = "#88c0d0", bg = "#3b4252" }
+progress_error  = { fg = "#ebcb8b", bg = "#bf616a" }
+
+[which]
+border          = { fg = "#81a1c1" }
+cand            = { fg = "#88c0d0" }
+rest            = { fg = "#4c566a" }
+desc            = { fg = "#b48ead" }
+separator_style = { fg = "#4c566a" }
+
+[confirm]
+border = { fg = "#81a1c1" }
+title  = { fg = "#88c0d0" }
+
+[spot]
+border   = { fg = "#81a1c1" }
+title    = { fg = "#88c0d0" }
+tbl_col  = { fg = "#81a1c1" }
+tbl_cell = { fg = "#ebcb8b", reversed = true }
+
+[notify]
+title_info  = { fg = "#a3be8c" }
+title_warn  = { fg = "#ebcb8b" }
+title_error = { fg = "#bf616a" }
+
+[pick]
+border = { fg = "#81a1c1" }
+active = { fg = "#b48ead", bold = true }
+
+[input]
+border   = { fg = "#81a1c1" }
+selected = { reversed = true }
+
+[cmp]
+border = { fg = "#81a1c1" }
+active = { fg = "#2e3440", bg = "#88c0d0" }
+
+[tasks]
+border  = { fg = "#81a1c1" }
+hovered = { fg = "#b48ead", bold = true }
+
+[help]
+border  = { fg = "#81a1c1" }
+chord   = { fg = "#88c0d0" }
+hovered = { fg = "#2e3440", bg = "#88c0d0", bold = true }
+
+[filetype]
+rules = [
+	{ mime = "**/image/*", fg = "#ebcb8b" },
+	{ mime = "**/{audio,video}/*", fg = "#b48ead" },
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#d08770" },
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#8fbcbb" },
+	{ mime = "vfs/{absent,stale}", fg = "#4c566a" },
+	{ url = "*", is = "orphan", bg = "#bf616a" },
+	{ url = "*", is = "exec", fg = "#a3be8c" },
+	{ url = "*", is = "dummy", bg = "#bf616a" },
+	{ url = "*/", is = "dummy", bg = "#bf616a" },
+	{ url = "*/", fg = "#81a1c1" },
+]

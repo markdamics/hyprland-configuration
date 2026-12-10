@@ -1,0 +1,44 @@
+# 静 mako — frosted Nord notifications
+
+font=JetBrains Mono 11
+width=380
+height=160
+margin=14
+padding=16
+outer-margin=8,14,0,0
+border-size=2
+border-radius=16
+icons=1
+max-icon-size=48
+icon-location=left
+anchor=top-right
+layer=overlay
+default-timeout=6000
+max-visible=5
+markup=1
+format=<b>%s</b>\n%b
+
+background-color=#2e3440cc
+text-color=#eceff4
+border-color=#88c0d066
+progress-color=over #5e81ac88
+
+[urgency=low]
+border-color=#4c566a99
+default-timeout=4000
+
+[urgency=high]
+border-color=#bf616a
+background-color=#3b4252dd
+default-timeout=0
+
+# OSD bubbles from ~/.config/hypr/scripts/osd.sh (volume, brightness, night light)
+[app-name=osd]
+width=260
+format=<b>%s</b>
+border-color=#88c0d0aa
+progress-color=over #88c0d0aa
+default-timeout=1200
+
+[mode=do-not-disturb]
+invisible=1

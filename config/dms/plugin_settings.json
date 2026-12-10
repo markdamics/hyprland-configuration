@@ -1,0 +1,22 @@
+{
+  "typedFocusedWindow": {
+    "enabled": true,
+    "showIcon": false,
+    "maxTitleWidth": "250"
+  },
+  "dankKDEConnect": {
+    "enabled": true,
+    "selectedDeviceId": "f919ec62_8587_4672_9579_56e62f92f839",
+    "hideUnpairedDevices": false,
+    "preferredDeviceId": "f919ec62_8587_4672_9579_56e62f92f839",
+    "deviceRecentImagesPathMap": "{\"f919ec62_8587_4672_9579_56e62f92f839\":\"/home/mdamics/Downloads/phone\"}"
+  },
+  "wallpaperCarousel": {
+    "enabled": true
+  },
+  "screenCaptureToolbar": {
+    "enabled": true,
+    "customPath": "./Pictures/KeepInTrack",
+    "captureMode": "window"
+  }
+}

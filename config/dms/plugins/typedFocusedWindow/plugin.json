@@ -1,0 +1,12 @@
+{
+    "id": "typedFocusedWindow",
+    "name": "Focused Window (Typed)",
+    "description": "Focused window title prefixed with a rule-based app type, e.g. \"Terminal: nvim\"",
+    "version": "1.0.0",
+    "author": "mdamics",
+    "icon": "web_asset",
+    "type": "widget",
+    "component": "./TypedFocusedWindow.qml",
+    "settings": "./TypedFocusedWindowSettings.qml",
+    "permissions": ["settings_read", "settings_write", "process"]
+}
